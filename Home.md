@@ -1,1 +1,1 @@
-Welcome to the KeeAgent wiki!
+see http://www.lechnology.com/KeeAgent
