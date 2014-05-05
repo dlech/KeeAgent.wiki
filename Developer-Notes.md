@@ -26,3 +26,19 @@ These are not saved in KeeAgent.csproj, so you have to manually set them up.
     Also leave out the `--debug` command line argument for these configurations.
 
 ## Building KeeAgent in Xamarin Studio (Linux/Mac)
+
+* Suggest that you use at Monodevelop >= 4.0
+* Get the code:
+        git clone git://github.com/dlech/KeeAgent
+        cd KeeAgent
+        git submodule init
+        git submodule update
+        cp Local.proj.sample.linux Local.proj # You may need to edit this file
+        mozroots --import --sync # this is so SSL works with nuget
+* In monodevelop:
+    * Make sure you have the nuget addin installed.
+        * Add `http://mrward.github.com/monodevelop-nuget-addin-repository/4.0/main.mrep` to the addin sources.
+        * see https://github.com/mrward/monodevelop-nuget-addin for more info
+    * Open the `KeeAgent.sln` file.
+    * Expand `SshAgentLib` project and right-click on *References*. Select *Restore NuGet Packages*. This will download the BouncyCastle crypto library.
+    * Should be good to build and run now.
