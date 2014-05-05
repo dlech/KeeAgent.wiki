@@ -38,6 +38,7 @@ These are not saved in KeeAgent.csproj, so you have to manually set them up.
         mozroots --import --sync # this is so SSL works with nuget
 
 * In monodevelop:
+    * In Edit > Preferences... > Projects > Build, check the box that says *Compile the project using MSBuild/Xbuild*. In newer versions, this option is not there (it is set per project in the project options). You must restart Monodevelop after making this change.
     * Make sure you have the nuget addin installed.
         * Add `http://mrward.github.com/monodevelop-nuget-addin-repository/4.0/main.mrep` to the addin sources.
         * see https://github.com/mrward/monodevelop-nuget-addin for more info
