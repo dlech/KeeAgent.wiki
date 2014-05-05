@@ -29,12 +29,14 @@ These are not saved in KeeAgent.csproj, so you have to manually set them up.
 
 * Suggest that you use at Monodevelop >= 4.0
 * Get the code:
+
         git clone git://github.com/dlech/KeeAgent
         cd KeeAgent
         git submodule init
         git submodule update
         cp Local.proj.sample.linux Local.proj # You may need to edit this file
         mozroots --import --sync # this is so SSL works with nuget
+
 * In monodevelop:
     * Make sure you have the nuget addin installed.
         * Add `http://mrward.github.com/monodevelop-nuget-addin-repository/4.0/main.mrep` to the addin sources.
