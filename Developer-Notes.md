@@ -43,4 +43,5 @@ These are not saved in KeeAgent.csproj, so you have to manually set them up.
         * see https://github.com/mrward/monodevelop-nuget-addin for more info
     * Open the `KeeAgent.sln` file.
     * Expand `SshAgentLib` project and right-click on *References*. Select *Restore NuGet Packages*. This will download the BouncyCastle crypto library.
+    * Close and re-open the solution if it still says that BouncyCastle is missing.
     * Should be good to build and run now.
