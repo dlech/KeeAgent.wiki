@@ -28,6 +28,15 @@ These are not saved in KeeAgent.csproj, so you have to manually set them up.
 ## Building KeeAgent in Xamarin Studio (Linux/Mac)
 
 * Suggest that you use at Monodevelop >= 4.0
+* Get my KeePass plugin dev tools.
+    * On Ubuntu and derivatives, you can download from my ppa:
+
+            sudo apt-add-repository ppa:dlech/keepass2-plugin-dev
+            sudo apt-get update
+            sudo apt-get install keepass2-plugin-dev
+
+    * Other platforms, you can download and build from `git://github.com/dlech/KeePassPluginDevTools`. Be sure to build the *Release* configuration and not *Debug*. Note: you will need to edit the `Local.proj` file mentioned below to specify the path where the binary files are.
+
 * Get the code:
 
         git clone git://github.com/dlech/KeeAgent
