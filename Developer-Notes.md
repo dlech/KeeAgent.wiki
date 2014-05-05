@@ -28,6 +28,7 @@ These are not saved in KeeAgent.csproj, so you have to manually set them up.
 ## Building KeeAgent in Xamarin Studio (Linux/Mac)
 
 * Suggest that you use at Monodevelop >= 4.0
+* Make sure you are using the OpenSSH SSH agent and not the GNOME Keyring SSH agent. [Instructions here](http://lechnology.com/software/keeagent/installation/#disable-ssh-component-of-gnome-keyring).
 * Get my KeePass plugin dev tools.
     * On Ubuntu and derivatives, you can download from my ppa:
 
