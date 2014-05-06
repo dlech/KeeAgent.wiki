@@ -44,7 +44,7 @@ These are not saved in KeeAgent.csproj, so you have to manually set them up.
         cd KeeAgent
         git submodule init
         git submodule update
-        cp Local.proj.sample.linux Local.proj # You may need to edit this file
+        cp Local.proj.sample.linux Local.proj # You need to edit this file unless you installed keepass2 and keepass2-plugin-dev from .deb packages
         mozroots --import --sync # this is so SSL works with nuget
 
 * In monodevelop:
