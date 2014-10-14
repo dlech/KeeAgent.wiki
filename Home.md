@@ -1,3 +1,3 @@
-see http://www.lechnology.com/software/keeagent
+Usage: see http://www.lechnology.com/software/keeagent
 
-[[Developer Notes]]
+Developers: see [[Developer Notes]]
