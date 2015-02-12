@@ -1,1 +1,1 @@
-The content of this page has been moved to the [HACKING section of the README](https://github.com/dlech/KeeAgent#HACKING).
+The content of this page has been moved to the [HACKING section of the README](https://github.com/dlech/KeeAgent#hacking).
